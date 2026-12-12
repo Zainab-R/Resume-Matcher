@@ -1,0 +1,22 @@
+Candidate 029
+candidate029@example.com | +92 300 0000029 | Multan, Pakistan
+
+SUMMARY
+DevOps Engineer with 3 years of experience in Dockerfile, Bash and CHEF.
+
+SKILLS
+Dockerfile, Bash, CHEF, Infrastructure As Code, GitHub Actions, Linux, GitLab CI, Google Cloud, Azure Cloud
+
+STRENGTHS
+Public Speaking
+
+EXPERIENCE
+DevOps Engineer - a fintech startup (2022 - 2024)
+- Collaborated with cross-functional teams on Jenkins Pipeline and GitLab CI initiatives.
+- Collaborated with cross-functional teams on Linux and CHEF initiatives.
+DevOps Engineer - Techlogix (2020 - 2022)
+- Built internal tools with Python3, reducing manual effort by 55%.
+- Collaborated with cross-functional teams on Office 365 and Statistics initiatives.
+
+EDUCATION
+BS Computer Science - FAST NUCES

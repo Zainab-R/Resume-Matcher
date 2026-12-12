@@ -1,0 +1,22 @@
+Candidate 017
+candidate017@example.com | +92 300 0000017 | Multan, Pakistan
+
+SUMMARY
+Software Engineer with 2 years of experience in AWS, Pandas and Vanilla Js.
+
+SKILLS
+AWS, Pandas, Vanilla Js, Web Api, Docker, CSS, Git, Python, Redis, Django, Linux, Flask
+
+STRENGTHS
+Teamwork, Time Management
+
+EXPERIENCE
+Software Engineer - Systems Ltd (2022 - 2024)
+- Worked closely with the product team, applying CI/CD to deliver releases on time.
+- Automated recurring tasks with MySQL and documented the process.
+Software Engineer - Arbisoft (2020 - 2022)
+- Collaborated with cross-functional teams on Flask and SQL initiatives.
+- Improved system reliability by introducing Linux practices together with Scipy.
+
+EDUCATION
+BS Computer Science - FAST NUCES

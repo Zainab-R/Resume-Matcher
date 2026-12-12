@@ -1,0 +1,15 @@
+.NET Developer
+Develop web applications on the Microsoft stack.
+
+Requirements:
+- C# and .NET / .NET Core, ASP.NET MVC and Web API
+- SQL Server and T-SQL
+- Entity Framework or similar ORM
+- HTML, CSS, JavaScript and jQuery
+- Object-oriented programming and design patterns
+- Git, Visual Studio
+
+Nice to have:
+- Angular or React
+- Microsoft Azure
+- Unit testing with NUnit

@@ -1,0 +1,22 @@
+Candidate 044
+candidate044@example.com | +92 300 0000044 | Multan, Pakistan
+
+SUMMARY
+Software Tester with 4 years of experience in Unit Testing, Software Testing and Agile Development.
+
+SKILLS
+Unit Testing, Software Testing, Agile Development, Jira, Performance Testing, Defect Tracking, Java
+
+STRENGTHS
+Communication, Time Management
+
+EXPERIENCE
+Software Tester - Arbisoft (2022 - 2024)
+- Developed and maintained features using Java and Git.
+- Developed and maintained features using Defect Tracking and Linux.
+Software Tester - NetSol (2020 - 2022)
+- Developed and maintained features using Performance Testing and Azure Devops.
+- Automated recurring tasks with Apache Http Server and documented the process.
+
+EDUCATION
+BS Computer Science - FAST NUCES

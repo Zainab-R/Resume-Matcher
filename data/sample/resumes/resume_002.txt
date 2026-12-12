@@ -1,0 +1,19 @@
+Candidate 002
+candidate002@example.com | +92 300 0000002 | Multan, Pakistan
+
+SUMMARY
+Machine Learning Engineer with 3 years of experience in Pyspark, Natural Language Processing and Pandas.
+
+SKILLS
+Pyspark, Natural Language Processing, Pandas, Seaborn, Data Visualization, Neural Networks, Microsoft Azure, Scipy, Feature Extraction, Python
+
+EXPERIENCE
+Machine Learning Engineer - a fintech startup (2022 - 2024)
+- Worked closely with the product team, applying Pyspark to deliver releases on time.
+- Automated recurring tasks with Hadoop and documented the process.
+Machine Learning Engineer - Techlogix (2020 - 2022)
+- Collaborated with cross-functional teams on Regression Analysis and Data Visualization initiatives.
+- Built internal tools with Scipy, reducing manual effort by 16%.
+
+EDUCATION
+BS Computer Science - Air University

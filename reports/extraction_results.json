@@ -1,0 +1,53 @@
+{
+  "resumes": 64,
+  "micro_precision": 0.9837,
+  "micro_recall": 0.9987,
+  "micro_f1": 0.9912,
+  "macro_f1": 0.9902,
+  "target_f1": 0.8,
+  "target_met": true,
+  "most_common_false_positives": [
+    [
+      "Java",
+      3
+    ],
+    [
+      "Machine Learning",
+      2
+    ],
+    [
+      "SQL",
+      2
+    ],
+    [
+      "Data Analysis",
+      1
+    ],
+    [
+      "JavaScript",
+      1
+    ],
+    [
+      "Python",
+      1
+    ],
+    [
+      "Git",
+      1
+    ],
+    [
+      "Software Testing",
+      1
+    ],
+    [
+      "Database Administration",
+      1
+    ]
+  ],
+  "most_common_misses": [
+    [
+      "Responsive Design",
+      1
+    ]
+  ]
+}

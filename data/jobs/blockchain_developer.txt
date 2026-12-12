@@ -1,0 +1,15 @@
+Blockchain Developer
+Build decentralised applications and smart contracts.
+
+Requirements:
+- Blockchain fundamentals, Ethereum and Hyperledger
+- Smart contracts in Solidity
+- JavaScript, Node.js and Web3
+- Cryptography basics
+- REST APIs
+- Git
+
+Nice to have:
+- Go or Python
+- React for dApp front-ends
+- Docker

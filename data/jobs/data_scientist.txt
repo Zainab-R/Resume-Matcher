@@ -1,0 +1,19 @@
+Data Scientist
+We are looking for a Data Scientist to build predictive models that improve our products.
+
+Responsibilities:
+- Explore large datasets, run statistical analysis and communicate findings to stakeholders
+- Build, evaluate and deploy machine learning models for classification and forecasting
+- Work with NLP techniques for text classification and sentiment analysis
+
+Requirements:
+- Strong Python programming with Pandas, NumPy and scikit-learn
+- Solid understanding of machine learning, statistics and feature engineering
+- Experience with deep learning frameworks such as TensorFlow or PyTorch
+- SQL for querying data
+- Data visualization with Matplotlib, Seaborn or Tableau
+- Good communication and problem solving skills
+
+Nice to have:
+- Experience with Apache Spark or big data tools
+- Cloud platforms (AWS or Azure) and Docker

@@ -1,0 +1,17 @@
+QA / Test Automation Engineer
+Ensure the quality of our web and mobile applications.
+
+Requirements:
+- Manual testing: writing test cases, test plans, functional and regression testing
+- Test automation with Selenium WebDriver
+- Programming in Java or Python for automation scripts
+- TestNG or JUnit frameworks
+- API testing with Postman
+- Bug tracking with Jira
+- SQL for data validation
+- Attention to detail and communication
+
+Nice to have:
+- Performance testing with JMeter
+- CI/CD with Jenkins
+- Agile / Scrum

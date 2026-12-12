@@ -1,0 +1,22 @@
+Candidate 062
+candidate062@example.com | +92 300 0000062 | Multan, Pakistan
+
+SUMMARY
+SQL Developer with 9 years of experience in Unix Shell, SQL and Mongoose.
+
+SKILLS
+Unix Shell, SQL, Mongoose, Extract Transform Load, Centos, Windows Server
+
+STRENGTHS
+Problem Solving
+
+EXPERIENCE
+SQL Developer - Techlogix (2022 - 2024)
+- Improved system reliability by introducing Microsoft Office practices together with Microsoft SQL Server.
+- Worked closely with the product team, applying SQL to deliver releases on time.
+SQL Developer - Arbisoft (2020 - 2022)
+- Automated recurring tasks with Extract Transform Load and documented the process.
+- Collaborated with cross-functional teams on Agile and Unix Shell initiatives.
+
+EDUCATION
+BS Computer Science - Air University

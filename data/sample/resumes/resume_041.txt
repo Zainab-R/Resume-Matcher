@@ -1,0 +1,22 @@
+Candidate 041
+candidate041@example.com | +92 300 0000041 | Multan, Pakistan
+
+SUMMARY
+QA Engineer with 3 years of experience in TSQL, Python and Core Java.
+
+SKILLS
+TSQL, Python, Core Java, Jenkins, Regression Testing, Jira, Agile Methodology
+
+STRENGTHS
+Teamwork, Analytical Problem Solving
+
+EXPERIENCE
+QA Engineer - 10Pearls (2022 - 2024)
+- Worked closely with the product team, applying Load Testing to deliver releases on time.
+- Automated recurring tasks with CI/CD and documented the process.
+QA Engineer - Contour Software (2020 - 2022)
+- Collaborated with cross-functional teams on Bug Tracking and Agile Methodology initiatives.
+- Built internal tools with Core Java, reducing manual effort by 23%.
+
+EDUCATION
+BS Computer Science - Air University

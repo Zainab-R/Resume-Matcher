@@ -1,0 +1,19 @@
+Candidate 026
+candidate026@example.com | +92 300 0000026 | Multan, Pakistan
+
+SUMMARY
+Cloud Engineer with 9 years of experience in Linux, GitLab CI and AWS.
+
+SKILLS
+Linux, GitLab CI, AWS, Bitbucket, CHEF, IAC, Kubernetes, Nginx, Unix Shell, Google Cloud Platform, Nagios
+
+EXPERIENCE
+Cloud Engineer - Contour Software (2022 - 2024)
+- Designed solutions based on Python; mentored two interns in Agile Development.
+- Developed and maintained features using SQL and Containerization.
+Cloud Engineer - Contour Software (2020 - 2022)
+- Automated recurring tasks with Linux and documented the process.
+- Worked closely with the product team, applying Microsoft Azure to deliver releases on time.
+
+EDUCATION
+BS Computer Science - FAST NUCES

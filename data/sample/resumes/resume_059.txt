@@ -1,0 +1,19 @@
+Candidate 059
+candidate059@example.com | +92 300 0000059 | Multan, Pakistan
+
+SUMMARY
+SQL Developer with 8 years of experience in Bash, ELT and Windows Server.
+
+SKILLS
+Bash, ELT, Windows Server, Ubuntu, Sql Queries, Data Warehousing, PSQL
+
+EXPERIENCE
+SQL Developer - Techlogix (2022 - 2024)
+- Worked closely with the product team, applying Database Administration to deliver releases on time.
+- Designed solutions based on Windows Server; mentored two interns in Data Modelling.
+SQL Developer - Techlogix (2020 - 2022)
+- Built internal tools with Bash, reducing manual effort by 22%.
+- Improved system reliability by introducing Scikit practices together with MongoDB.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University

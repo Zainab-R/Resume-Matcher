@@ -1,0 +1,16 @@
+Java Developer
+Join our backend team to design and build scalable enterprise applications.
+
+Requirements:
+- Strong Core Java and object-oriented programming
+- Spring Boot, Spring MVC and Hibernate / JPA
+- Building RESTful APIs and microservices
+- Relational databases such as MySQL or Oracle and writing SQL
+- Unit testing with JUnit
+- Version control with Git, Maven build tools
+- Teamwork and problem solving
+
+Preferred:
+- Experience with Docker and Kubernetes
+- Familiarity with Angular or React is a plus
+- Agile / Scrum experience

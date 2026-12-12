@@ -1,0 +1,15 @@
+IT Systems Administrator
+Support and maintain company IT systems and users.
+
+Requirements:
+- Windows Server, Active Directory and Linux administration
+- Networking: TCP/IP, DNS, DHCP, LAN/WAN, routing and switching
+- Troubleshooting hardware and software issues
+- Microsoft Office / Excel
+- Network security, firewalls and VPN
+- Customer service and communication skills
+
+Nice to have:
+- Cloud (Azure or AWS)
+- PowerShell scripting
+- ITIL, Jira

@@ -1,0 +1,22 @@
+Candidate 005
+candidate005@example.com | +92 300 0000005 | Multan, Pakistan
+
+SUMMARY
+Data Scientist with 9 years of experience in Data Visualization, Statistical Learning and NumPy.
+
+SKILLS
+Data Visualization, Statistical Learning, NumPy, Microsoft Azure, Feature Extraction, TensorFlow, Torch, Plotly, Tableau, Docker
+
+STRENGTHS
+Debugging
+
+EXPERIENCE
+Data Scientist - Contour Software (2022 - 2024)
+- Developed and maintained features using Build Pipelines and AWS.
+- Automated recurring tasks with A/B Testing and documented the process.
+Data Scientist - a fintech startup (2020 - 2022)
+- Built internal tools with NumPy, reducing manual effort by 54%.
+- Designed solutions based on Ms Office; mentored two interns in Agile.
+
+EDUCATION
+BS Computer Science - COMSATS University

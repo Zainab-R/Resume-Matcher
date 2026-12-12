@@ -1,0 +1,22 @@
+Candidate 038
+candidate038@example.com | +92 300 0000038 | Multan, Pakistan
+
+SUMMARY
+Web Designer with 9 years of experience in ES6, jQuery and Bootstrap.
+
+SKILLS
+ES6, jQuery, Bootstrap, Figma
+
+STRENGTHS
+Teamwork, Problem Solving
+
+EXPERIENCE
+Web Designer - a fintech startup (2022 - 2024)
+- Automated recurring tasks with Windows Server and documented the process.
+- Designed solutions based on jQuery; mentored two interns in WordPress.
+Web Designer - 10Pearls (2020 - 2022)
+- Worked closely with the product team, applying Figma to deliver releases on time.
+- Automated recurring tasks with User Experience and documented the process.
+
+EDUCATION
+BS Computer Science - FAST NUCES

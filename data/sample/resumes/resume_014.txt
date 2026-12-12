@@ -1,0 +1,22 @@
+Candidate 014
+candidate014@example.com | +92 300 0000014 | Multan, Pakistan
+
+SUMMARY
+Java Developer with 4 years of experience in Object-Oriented Programming, React and Oracle Db.
+
+SKILLS
+Object-Oriented Programming, React, Oracle Db, Maven, Hibernate, TDD, Kubernetes
+
+STRENGTHS
+Problem Solving
+
+EXPERIENCE
+Java Developer - NetSol (2022 - 2024)
+- Worked closely with the product team, applying Kanban to deliver releases on time.
+- Collaborated with cross-functional teams on My Sql and Bash initiatives.
+Java Developer - NetSol (2020 - 2022)
+- Worked closely with the product team, applying Object-Oriented Programming to deliver releases on time.
+- Collaborated with cross-functional teams on Maven and Kubernetes initiatives.
+
+EDUCATION
+BS Computer Science - Air University

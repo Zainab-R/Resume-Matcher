@@ -1,0 +1,22 @@
+Candidate 047
+candidate047@example.com | +92 300 0000047 | Multan, Pakistan
+
+SUMMARY
+Software Tester with 9 years of experience in Python, Unit Tests and Webdriver.
+
+SKILLS
+Python, Unit Tests, Webdriver, Stress Testing
+
+STRENGTHS
+Deadline-Driven, Cross-Functional Collaboration
+
+EXPERIENCE
+Software Tester - Arbisoft (2022 - 2024)
+- Automated recurring tasks with Python and documented the process.
+- Built internal tools with Agile, reducing manual effort by 31%.
+Software Tester - Arbisoft (2020 - 2022)
+- Automated recurring tasks with Structured Query Language and documented the process.
+- Automated recurring tasks with Webdriver and documented the process.
+
+EDUCATION
+BS Computer Science - COMSATS University

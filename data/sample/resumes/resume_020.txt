@@ -1,0 +1,22 @@
+Candidate 020
+candidate020@example.com | +92 300 0000020 | Multan, Pakistan
+
+SUMMARY
+Backend Developer with 2 years of experience in Git, OOP and Linux.
+
+SKILLS
+Git, OOP, Linux, Pandas, Scipy, SQL, MySQL
+
+STRENGTHS
+Problem Solving, Communication
+
+EXPERIENCE
+Backend Developer - 10Pearls (2022 - 2024)
+- Worked closely with the product team, applying Flask to deliver releases on time.
+- Automated recurring tasks with Containerization and documented the process.
+Backend Developer - a fintech startup (2020 - 2022)
+- Automated recurring tasks with OOP and documented the process.
+- Collaborated with cross-functional teams on Angular and Scipy initiatives.
+
+EDUCATION
+BS Computer Science - UET Lahore

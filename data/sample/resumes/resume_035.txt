@@ -1,0 +1,22 @@
+Candidate 035
+candidate035@example.com | +92 300 0000035 | Multan, Pakistan
+
+SUMMARY
+UI Designer with 8 years of experience in PHP, WordPress and Figma.
+
+SKILLS
+PHP, WordPress, Figma, Html5, User Interface Design, Adobe Creative Suite, Responsive Design, SEO, Twitter Bootstrap
+
+STRENGTHS
+Problem Solving
+
+EXPERIENCE
+UI Designer - Systems Ltd (2022 - 2024)
+- Improved system reliability by introducing React practices together with Angular.
+- Built internal tools with Twitter Bootstrap, reducing manual effort by 22%.
+UI Designer - Contour Software (2020 - 2022)
+- Worked closely with the product team, applying MySQL to deliver releases on time.
+- Collaborated with cross-functional teams on JavaScript and Adobe Creative Suite initiatives.
+
+EDUCATION
+BS Computer Science - Air University

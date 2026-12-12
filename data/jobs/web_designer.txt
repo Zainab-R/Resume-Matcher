@@ -1,0 +1,15 @@
+Web Designer / Front-end Developer
+Create attractive, responsive websites and user interfaces.
+
+Requirements:
+- HTML5, CSS3 and JavaScript
+- Responsive design and Bootstrap
+- jQuery and basic React or Angular
+- UI/UX design, wireframing and prototyping in Figma or Adobe XD
+- Adobe Photoshop and Illustrator for graphics
+- Attention to detail and creativity
+
+Nice to have:
+- WordPress theme customization
+- SEO basics
+- PHP

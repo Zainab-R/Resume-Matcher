@@ -1,0 +1,16 @@
+DevOps Engineer
+We are hiring a DevOps Engineer to automate our infrastructure and deployments.
+
+Requirements:
+- Hands-on experience with AWS (EC2, S3, IAM, CloudWatch)
+- Docker containerization and Kubernetes orchestration
+- CI/CD pipelines with Jenkins, GitLab CI or GitHub Actions
+- Infrastructure as code using Terraform and configuration management with Ansible
+- Linux administration and shell scripting (Bash)
+- Git and branching strategies
+- Monitoring with Prometheus and Grafana
+
+Nice to have:
+- Python scripting
+- Azure or Google Cloud
+- Nginx / Apache configuration

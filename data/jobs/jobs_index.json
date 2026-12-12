@@ -1,0 +1,45 @@
+{
+  "data_scientist.txt": [
+    "Data Science"
+  ],
+  "java_developer.txt": [
+    "Java Developer"
+  ],
+  "python_developer.txt": [
+    "Python Developer"
+  ],
+  "devops_engineer.txt": [
+    "DevOps Engineer"
+  ],
+  "web_designer.txt": [
+    "Web Designing"
+  ],
+  "qa_engineer.txt": [
+    "Testing",
+    "Automation Testing"
+  ],
+  "network_security_engineer.txt": [
+    "Network Security Engineer"
+  ],
+  "database_administrator.txt": [
+    "Database"
+  ],
+  "hadoop_engineer.txt": [
+    "Hadoop"
+  ],
+  "etl_developer.txt": [
+    "ETL Developer"
+  ],
+  "dotnet_developer.txt": [
+    "DotNet Developer"
+  ],
+  "blockchain_developer.txt": [
+    "Blockchain"
+  ],
+  "sap_developer.txt": [
+    "SAP Developer"
+  ],
+  "it_support.txt": [
+    "INFORMATION-TECHNOLOGY"
+  ]
+}

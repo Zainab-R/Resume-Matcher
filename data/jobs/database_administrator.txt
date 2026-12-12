@@ -1,0 +1,16 @@
+Database Administrator / Database Developer
+Manage and optimise our production databases.
+
+Requirements:
+- SQL, PL/SQL and T-SQL
+- Oracle Database and Microsoft SQL Server administration
+- MySQL or PostgreSQL
+- Database design, normalization and data modeling
+- Performance tuning, query optimization, backup and recovery
+- Linux and Windows Server
+- Attention to detail
+
+Nice to have:
+- MongoDB or other NoSQL databases
+- ETL and data warehousing (SSIS)
+- Shell scripting

@@ -1,0 +1,15 @@
+ETL Developer
+Design and maintain ETL processes for our data warehouse.
+
+Requirements:
+- ETL tools such as Informatica, Talend or SSIS
+- Data warehousing concepts: star schema, dimensional modeling
+- Strong SQL and PL/SQL
+- Oracle or SQL Server databases
+- Unix / Linux shell scripting
+- Data analysis and documentation
+
+Nice to have:
+- Python
+- Snowflake or Redshift
+- Power BI or Tableau

@@ -1,0 +1,22 @@
+Candidate 032
+candidate032@example.com | +92 300 0000032 | Multan, Pakistan
+
+SUMMARY
+Cloud Engineer with 8 years of experience in K8S, Git and GitHub Actions.
+
+SKILLS
+K8S, Git, GitHub Actions, Jenkins, Jira
+
+STRENGTHS
+Problem Solving
+
+EXPERIENCE
+Cloud Engineer - Systems Ltd (2022 - 2024)
+- Developed and maintained features using K8S and Jenkins.
+- Improved system reliability by introducing RHEL practices together with Microsoft Office.
+Cloud Engineer - Systems Ltd (2020 - 2022)
+- Built internal tools with Jmeter, reducing manual effort by 59%.
+- Built internal tools with Git, reducing manual effort by 47%.
+
+EDUCATION
+BS Computer Science - UET Lahore

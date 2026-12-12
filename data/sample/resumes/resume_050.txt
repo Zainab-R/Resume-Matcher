@@ -1,0 +1,22 @@
+Candidate 050
+candidate050@example.com | +92 300 0000050 | Multan, Pakistan
+
+SUMMARY
+Security Analyst with 3 years of experience in IDS, Bash and CCNA.
+
+SKILLS
+IDS, Bash, CCNA, Penetration Testing, Cryptography, WAN, Active Directory, RDS, Azure Cloud
+
+STRENGTHS
+Verbal Communication
+
+EXPERIENCE
+Security Analyst - a fintech startup (2022 - 2024)
+- Automated recurring tasks with Linux and documented the process.
+- Improved system reliability by introducing Docker practices together with Penetration Testing.
+Security Analyst - 10Pearls (2020 - 2022)
+- Collaborated with cross-functional teams on Version Control and Ms Office initiatives.
+- Worked closely with the product team, applying Cryptography to deliver releases on time.
+
+EDUCATION
+BS Computer Science - FAST NUCES

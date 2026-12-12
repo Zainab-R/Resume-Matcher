@@ -1,0 +1,22 @@
+[theme]
+base = "light"
+primaryColor = "#7C3AED"
+backgroundColor = "#F8F7FD"
+secondaryBackgroundColor = "#F1EEFB"
+textColor = "#1B1838"
+linkColor = "#7C3AED"
+font = "Plus Jakarta Sans:https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+headingFont = "Sora:https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&display=swap"
+baseRadius = "large"
+borderColor = "#E6E2F5"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#14112B"
+secondaryBackgroundColor = "#221D45"
+textColor = "#E9E6FF"
+primaryColor = "#A78BFA"
+borderColor = "#2F2A5A"
+
+[server]
+maxUploadSize = 25

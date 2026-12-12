@@ -1,0 +1,19 @@
+Candidate 008
+candidate008@example.com | +92 300 0000008 | Multan, Pakistan
+
+SUMMARY
+Data Analyst with 7 years of experience in Aws Lambda, Deep Learning and PyTorch.
+
+SKILLS
+Aws Lambda, Deep Learning, PyTorch, Machine Learning
+
+EXPERIENCE
+Data Analyst - Contour Software (2022 - 2024)
+- Worked closely with the product team, applying SQL to deliver releases on time.
+- Built internal tools with Microsoft Office, reducing manual effort by 19%.
+Data Analyst - Contour Software (2020 - 2022)
+- Improved system reliability by introducing Deep Learning practices together with Machine Learning.
+- Improved system reliability by introducing Linux practices together with PyTorch.
+
+EDUCATION
+BS Computer Science - UET Lahore

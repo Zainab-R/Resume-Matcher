@@ -1,0 +1,22 @@
+Candidate 056
+candidate056@example.com | +92 300 0000056 | Multan, Pakistan
+
+SUMMARY
+Security Analyst with 6 years of experience in Ethical Hacking, Active Directory and Cryptography.
+
+SKILLS
+Ethical Hacking, Active Directory, Cryptography
+
+STRENGTHS
+Problem Solving, Time Management
+
+EXPERIENCE
+Security Analyst - Techlogix (2022 - 2024)
+- Automated recurring tasks with Sh Scripting and documented the process.
+- Developed and maintained features using Microsoft Office and Active Directory.
+Security Analyst - 10Pearls (2020 - 2022)
+- Improved system reliability by introducing Cryptography practices together with Ethical Hacking.
+- Developed and maintained features using Ethical Hacking and Ethical Hacking.
+
+EDUCATION
+BS Computer Science - COMSATS University

@@ -1,0 +1,14 @@
+SAP Developer
+Develop and support SAP solutions.
+
+Requirements:
+- SAP ABAP development
+- SAP HANA and S/4HANA
+- SAP modules such as FICO, MM or SD
+- SQL
+- Requirement gathering and client communication
+- Documentation
+
+Nice to have:
+- SAP Fiori / UI5 and JavaScript
+- Project management

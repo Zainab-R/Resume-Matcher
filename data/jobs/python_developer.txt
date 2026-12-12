@@ -1,0 +1,15 @@
+Python Developer
+We need a Python Developer to build web back-ends and automation tools.
+
+Requirements:
+- Excellent Python skills and OOP
+- Web frameworks: Django and/or Flask, building REST APIs
+- Databases: PostgreSQL or MySQL, SQL
+- Git version control and Linux command line
+- Writing unit tests with pytest
+- HTML, CSS and JavaScript basics
+
+Nice to have:
+- Pandas and NumPy for data processing
+- Docker, AWS and CI/CD pipelines
+- Celery, Redis

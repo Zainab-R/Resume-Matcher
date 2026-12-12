@@ -1,0 +1,16 @@
+Big Data / Hadoop Engineer
+Build large-scale data processing pipelines.
+
+Requirements:
+- Hadoop ecosystem: HDFS, MapReduce, Hive, HBase, Sqoop
+- Apache Spark / PySpark
+- Java or Scala programming
+- SQL
+- Linux and shell scripting
+- Data pipelines and ETL
+
+Nice to have:
+- Kafka streaming
+- Apache Airflow
+- AWS or Azure cloud data services
+- Python

@@ -1,0 +1,16 @@
+Network Security Engineer
+Protect our infrastructure and networks from threats.
+
+Requirements:
+- Networking fundamentals: TCP/IP, DNS, DHCP, routing and switching (CCNA level)
+- Firewalls, VPN, IDS/IPS configuration
+- Network security and information security best practices
+- Vulnerability assessment and penetration testing (Nmap, Metasploit, Burp Suite)
+- SIEM tools such as Splunk
+- Linux and Windows Server administration
+- Problem solving
+
+Nice to have:
+- Cryptography, PKI and SSL/TLS
+- Cloud security on AWS or Azure
+- Python or Bash scripting

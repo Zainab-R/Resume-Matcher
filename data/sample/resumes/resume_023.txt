@@ -1,0 +1,19 @@
+Candidate 023
+candidate023@example.com | +92 300 0000023 | Multan, Pakistan
+
+SUMMARY
+Backend Developer with 8 years of experience in Redis, Test Driven Development and Pandas.
+
+SKILLS
+Redis, Test Driven Development, Pandas, RHEL, Restful, DRF
+
+EXPERIENCE
+Backend Developer - Contour Software (2022 - 2024)
+- Built internal tools with Redis, reducing manual effort by 43%.
+- Collaborated with cross-functional teams on TCP/IP and Test Driven Development initiatives.
+Backend Developer - 10Pearls (2020 - 2022)
+- Worked closely with the product team, applying Microsoft Office to deliver releases on time.
+- Improved system reliability by introducing Restful practices together with Cyber Security.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University

@@ -1,0 +1,1382 @@
+id,category,tier,text
+resume_001.docx,Data Science,strong,"Candidate 001
+candidate001@example.com | +92 300 0000001 | Multan, Pakistan
+
+SUMMARY
+Data Scientist with 2 years of experience in AWS, Matplotlib and Regression Models.
+
+SKILLS
+AWS, Matplotlib, Regression Models, Tableau, Containers, Scipy, Spark Sql, Text Classification, Python 3, TensorFlow, PyTorch, Hadoop, scikit-learn
+
+STRENGTHS
+Teamwork
+
+EXPERIENCE
+Data Scientist - Systems Ltd (2022 - 2024)
+- Built internal tools with Spark Sql, reducing manual effort by 39%.
+- Improved system reliability by introducing Azure Functions practices together with Containers.
+Data Scientist - Contour Software (2020 - 2022)
+- Collaborated with cross-functional teams on Network Security and SQL initiatives.
+- Designed solutions based on Cryptography; mentored two interns in Text Classification.
+
+EDUCATION
+BS Computer Science - Air University"
+resume_002.txt,Data Science,strong,"Candidate 002
+candidate002@example.com | +92 300 0000002 | Multan, Pakistan
+
+SUMMARY
+Machine Learning Engineer with 3 years of experience in Pyspark, Natural Language Processing and Pandas.
+
+SKILLS
+Pyspark, Natural Language Processing, Pandas, Seaborn, Data Visualization, Neural Networks, Microsoft Azure, Scipy, Feature Extraction, Python
+
+EXPERIENCE
+Machine Learning Engineer - a fintech startup (2022 - 2024)
+- Worked closely with the product team, applying Pyspark to deliver releases on time.
+- Automated recurring tasks with Hadoop and documented the process.
+Machine Learning Engineer - Techlogix (2020 - 2022)
+- Collaborated with cross-functional teams on Regression Analysis and Data Visualization initiatives.
+- Built internal tools with Scipy, reducing manual effort by 16%.
+
+EDUCATION
+BS Computer Science - Air University"
+resume_003.pdf,Data Science,strong,"Candidate 003
+candidate003@example.com | +92 300 0000003 | Multan, Pakistan
+Gender: Female
+
+SUMMARY
+Data Scientist with 4 years of experience in Azure Functions, Unsupervised Learning and Pyspark.
+
+SKILLS
+Azure Functions, Unsupervised Learning, Pyspark, Tensor Flow, Data Visualisation, Tableau, NumPy, Hypothesis Testing, Python 3, Seaborn, SQL, scikit-learn, Pandas
+
+STRENGTHS
+Problem-Solving, Time Management, Collaborative
+
+EXPERIENCE
+Data Scientist - Techlogix (2022 - 2024)
+- Designed solutions based on Agile; mentored two interns in Natural Language Processing.
+- Automated recurring tasks with Jira and documented the process.
+Data Scientist - Techlogix (2020 - 2022)
+- Automated recurring tasks with AWS and documented the process.
+- Worked closely with the product team, applying Torch to deliver releases on time.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_004.docx,Data Science,medium,"Candidate 004
+candidate004@example.com | +92 300 0000004 | Multan, Pakistan
+
+SUMMARY
+Machine Learning Engineer with 4 years of experience in Pandas, Apache Spark and Feature Engineering.
+
+SKILLS
+Pandas, Apache Spark, Feature Engineering, scikit-learn, Cloudwatch, Big Data, Dockerfile, Hypothesis Testing, Predictive Modeling
+
+STRENGTHS
+Communication
+
+EXPERIENCE
+Machine Learning Engineer - Techlogix (2022 - 2024)
+- Built internal tools with Big Data, reducing manual effort by 54%.
+- Collaborated with cross-functional teams on Puppet and Feature Engineering initiatives.
+Machine Learning Engineer - Techlogix (2020 - 2022)
+- Collaborated with cross-functional teams on scikit-learn and Microsoft Office initiatives.
+- Collaborated with cross-functional teams on Python3 and PyTorch initiatives.
+
+EDUCATION
+BS Computer Science - COMSATS University"
+resume_005.txt,Data Science,medium,"Candidate 005
+candidate005@example.com | +92 300 0000005 | Multan, Pakistan
+
+SUMMARY
+Data Scientist with 9 years of experience in Data Visualization, Statistical Learning and NumPy.
+
+SKILLS
+Data Visualization, Statistical Learning, NumPy, Microsoft Azure, Feature Extraction, TensorFlow, Torch, Plotly, Tableau, Docker
+
+STRENGTHS
+Debugging
+
+EXPERIENCE
+Data Scientist - Contour Software (2022 - 2024)
+- Developed and maintained features using Build Pipelines and AWS.
+- Automated recurring tasks with A/B Testing and documented the process.
+Data Scientist - a fintech startup (2020 - 2022)
+- Built internal tools with NumPy, reducing manual effort by 54%.
+- Designed solutions based on Ms Office; mentored two interns in Agile.
+
+EDUCATION
+BS Computer Science - COMSATS University"
+resume_006.pdf,Data Science,medium,"Candidate 006
+candidate006@example.com | +92 300 0000006 | Multan, Pakistan
+Gender: Male
+
+SUMMARY
+Machine Learning Engineer with 6 years of experience in Feature Engineering, Torch and AWS.
+
+SKILLS
+Feature Engineering, Torch, AWS, scikit-learn, Named Entity Recognition, Pandas, Apache Hive, Python3, SQL
+
+STRENGTHS
+Meeting Deadlines
+
+EXPERIENCE
+Machine Learning Engineer - Techlogix (2022 - 2024)
+- Collaborated with cross-functional teams on Apache Hive and Docker initiatives.
+- Designed solutions based on Cascading Style Sheets; mentored two interns in Bitbucket.
+Machine Learning Engineer - Systems Ltd (2020 - 2022)
+- Improved system reliability by introducing Named Entity Recognition practices together with Data Visualization.
+- Developed and maintained features using Artificial Neural Networks and Pandas.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_007.docx,Data Science,weak,"Candidate 007
+candidate007@example.com | +92 300 0000007 | Multan, Pakistan
+
+SUMMARY
+Data Scientist with 4 years of experience in Neural Networks, Azure Cloud and Inferential Statistics.
+
+SKILLS
+Neural Networks, Azure Cloud, Inferential Statistics, TensorFlow, Torch, Feature Selection
+
+STRENGTHS
+Problem Solving, Communication
+
+EXPERIENCE
+Data Scientist - NetSol (2022 - 2024)
+- Built internal tools with Redis, reducing manual effort by 55%.
+- Collaborated with cross-functional teams on Linux and Feature Selection initiatives.
+Data Scientist - Contour Software (2020 - 2022)
+- Designed solutions based on Inferential Statistics; mentored two interns in Azure Cloud.
+- Built internal tools with Java Script, reducing manual effort by 40%.
+
+EDUCATION
+BS Computer Science - COMSATS University"
+resume_008.txt,Data Science,weak,"Candidate 008
+candidate008@example.com | +92 300 0000008 | Multan, Pakistan
+
+SUMMARY
+Data Analyst with 7 years of experience in Aws Lambda, Deep Learning and PyTorch.
+
+SKILLS
+Aws Lambda, Deep Learning, PyTorch, Machine Learning
+
+EXPERIENCE
+Data Analyst - Contour Software (2022 - 2024)
+- Worked closely with the product team, applying SQL to deliver releases on time.
+- Built internal tools with Microsoft Office, reducing manual effort by 19%.
+Data Analyst - Contour Software (2020 - 2022)
+- Improved system reliability by introducing Deep Learning practices together with Machine Learning.
+- Improved system reliability by introducing Linux practices together with PyTorch.
+
+EDUCATION
+BS Computer Science - UET Lahore"
+resume_009.pdf,Java Developer,strong,"Candidate 009
+candidate009@example.com | +92 300 0000009 | Multan, Pakistan
+Gender: Female
+
+SUMMARY
+Java Developer with 9 years of experience in Hibernate, Maven and HELM.
+
+SKILLS
+Hibernate, Maven, HELM, Oracle 12C, Docker, React, SVN, Angular
+
+STRENGTHS
+Teamwork, Time Management
+
+EXPERIENCE
+Java Developer - Arbisoft (2022 - 2024)
+- Built internal tools with SQL, reducing manual effort by 35%.
+- Worked closely with the product team, applying jQuery to deliver releases on time.
+Java Developer - Arbisoft (2020 - 2022)
+- Improved system reliability by introducing Oracle 12C practices together with Hibernate.
+- Improved system reliability by introducing Docker practices together with Restful Services.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_010.docx,Java Developer,strong,"Candidate 010
+candidate010@example.com | +92 300 0000010 | Multan, Pakistan
+
+SUMMARY
+Java Developer with 7 years of experience in Spring, Agile and Oracle 11G.
+
+SKILLS
+Spring, Agile, Oracle 11G, Microservice Architecture, Unit Testing, Java, Git, Angular.Js, Rest Api Development, React, Mariadb
+
+STRENGTHS
+Teamwork
+
+EXPERIENCE
+Java Developer - Arbisoft (2022 - 2024)
+- Automated recurring tasks with DHCP and documented the process.
+- Automated recurring tasks with Java and documented the process.
+Java Developer - Arbisoft (2020 - 2022)
+- Built internal tools with Linux, reducing manual effort by 30%.
+- Automated recurring tasks with Hibernate and documented the process.
+
+EDUCATION
+BS Computer Science - UET Lahore"
+resume_011.txt,Java Developer,strong,"Candidate 011
+candidate011@example.com | +92 300 0000011 | Multan, Pakistan
+
+SUMMARY
+Java Developer with 4 years of experience in Restful Api, Object-Oriented Programming and Agile.
+
+SKILLS
+Restful Api, Object-Oriented Programming, Agile, Apache Maven, Java Se, Docker Compose, React Js, Source Control, Test Driven Development, JPA
+
+STRENGTHS
+Working In Teams
+
+EXPERIENCE
+Java Developer - 10Pearls (2022 - 2024)
+- Improved system reliability by introducing Spring practices together with MySQL.
+- Worked closely with the product team, applying Oracle 11G to deliver releases on time.
+Java Developer - a fintech startup (2020 - 2022)
+- Automated recurring tasks with Apache Maven and documented the process.
+- Developed and maintained features using Docker Compose and Java Se.
+
+EDUCATION
+BS Computer Science - UET Lahore"
+resume_012.pdf,Java Developer,medium,"Candidate 012
+candidate012@example.com | +92 300 0000012 | Multan, Pakistan
+Gender: Male
+
+SUMMARY
+Java Developer with 4 years of experience in Spring Boot, Sql Queries and J2EE.
+
+SKILLS
+Spring Boot, Sql Queries, J2EE, Docker, Agile, JPA, Gradle
+
+EXPERIENCE
+Java Developer - NetSol (2022 - 2024)
+- Built internal tools with Microsoft Office, reducing manual effort by 59%.
+- Collaborated with cross-functional teams on JPA and Redis initiatives.
+Java Developer - Arbisoft (2020 - 2022)
+- Developed and maintained features using Angular 2+ and Git.
+- Improved system reliability by introducing Spring Boot practices together with J2EE.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_013.docx,Java Developer,medium,"Candidate 013
+candidate013@example.com | +92 300 0000013 | Multan, Pakistan
+
+SUMMARY
+Software Engineer with 1 years of experience in T-Sql, Docker and Object-Oriented Programming.
+
+SKILLS
+T-Sql, Docker, Object-Oriented Programming, Git, JPA, Unit Testing
+
+STRENGTHS
+Teamwork, Communication, Problem Solving, Time Management
+
+EXPERIENCE
+Software Engineer - Contour Software (2022 - 2024)
+- Automated recurring tasks with Kubernetes and documented the process.
+- Developed and maintained features using Continuous Delivery and Object-Oriented Programming.
+Software Engineer - Arbisoft (2020 - 2022)
+- Built internal tools with T-Sql, reducing manual effort by 36%.
+- Improved system reliability by introducing React practices together with Unit Testing.
+
+EDUCATION
+BS Computer Science - Air University"
+resume_014.txt,Java Developer,medium,"Candidate 014
+candidate014@example.com | +92 300 0000014 | Multan, Pakistan
+
+SUMMARY
+Java Developer with 4 years of experience in Object-Oriented Programming, React and Oracle Db.
+
+SKILLS
+Object-Oriented Programming, React, Oracle Db, Maven, Hibernate, TDD, Kubernetes
+
+STRENGTHS
+Problem Solving
+
+EXPERIENCE
+Java Developer - NetSol (2022 - 2024)
+- Worked closely with the product team, applying Kanban to deliver releases on time.
+- Collaborated with cross-functional teams on My Sql and Bash initiatives.
+Java Developer - NetSol (2020 - 2022)
+- Worked closely with the product team, applying Object-Oriented Programming to deliver releases on time.
+- Collaborated with cross-functional teams on Maven and Kubernetes initiatives.
+
+EDUCATION
+BS Computer Science - Air University"
+resume_015.pdf,Java Developer,weak,"Candidate 015
+candidate015@example.com | +92 300 0000015 | Multan, Pakistan
+Gender: Female
+
+SUMMARY
+Java Developer with 8 years of experience in React Hooks, Object Oriented Programming and SQL.
+
+SKILLS
+React Hooks, Object Oriented Programming, SQL, REST API, Version Control, Asana
+
+STRENGTHS
+Debugging
+
+EXPERIENCE
+Java Developer - Techlogix (2022 - 2024)
+- Built internal tools with Containers, reducing manual effort by 31%.
+- Improved system reliability by introducing Nagios practices together with Gitlab-Ci.
+Java Developer - Contour Software (2020 - 2022)
+- Built internal tools with GCP, reducing manual effort by 56%.
+- Automated recurring tasks with React Hooks and documented the process.
+
+EDUCATION
+BS Computer Science - UET Lahore"
+resume_016.docx,Java Developer,weak,"Candidate 016
+candidate016@example.com | +92 300 0000016 | Multan, Pakistan
+
+SUMMARY
+Backend Engineer with 3 years of experience in Object-Oriented Programming, Spring Boot and React.
+
+SKILLS
+Object-Oriented Programming, Spring Boot, React, Microservice Architecture
+
+EXPERIENCE
+Backend Engineer - 10Pearls (2022 - 2024)
+- Automated recurring tasks with Spring Boot and documented the process.
+- Collaborated with cross-functional teams on Agile and Microservice Architecture initiatives.
+Backend Engineer - Systems Ltd (2020 - 2022)
+- Built internal tools with SQL, reducing manual effort by 52%.
+- Worked closely with the product team, applying Css 3 to deliver releases on time.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_017.txt,Python Developer,strong,"Candidate 017
+candidate017@example.com | +92 300 0000017 | Multan, Pakistan
+
+SUMMARY
+Software Engineer with 2 years of experience in AWS, Pandas and Vanilla Js.
+
+SKILLS
+AWS, Pandas, Vanilla Js, Web Api, Docker, CSS, Git, Python, Redis, Django, Linux, Flask
+
+STRENGTHS
+Teamwork, Time Management
+
+EXPERIENCE
+Software Engineer - Systems Ltd (2022 - 2024)
+- Worked closely with the product team, applying CI/CD to deliver releases on time.
+- Automated recurring tasks with MySQL and documented the process.
+Software Engineer - Arbisoft (2020 - 2022)
+- Collaborated with cross-functional teams on Flask and SQL initiatives.
+- Improved system reliability by introducing Linux practices together with Scipy.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_018.pdf,Python Developer,strong,"Candidate 018
+candidate018@example.com | +92 300 0000018 | Multan, Pakistan
+Gender: Male
+
+SUMMARY
+Software Engineer with 2 years of experience in Postgres, JavaScript and Linux.
+
+SKILLS
+Postgres, JavaScript, Linux, Celery, Pandas, Cascading Style Sheets, Junit, NumPy, Rest Api Development, Redis, Mariadb, Flask, Html5
+
+STRENGTHS
+Problem Solving, Time Management
+
+EXPERIENCE
+Software Engineer - 10Pearls (2022 - 2024)
+- Designed solutions based on Python 3; mentored two interns in Docker.
+- Developed and maintained features using SVN and SQL.
+Software Engineer - Arbisoft (2020 - 2022)
+- Worked closely with the product team, applying Jira to deliver releases on time.
+- Automated recurring tasks with Aws Lambda and documented the process.
+
+EDUCATION
+BS Computer Science - Air University"
+resume_019.docx,Python Developer,strong,"Candidate 019
+candidate019@example.com | +92 300 0000019 | Multan, Pakistan
+
+SUMMARY
+Backend Developer with 3 years of experience in Unit Testing, Structured Query Language and IAM.
+
+SKILLS
+Unit Testing, Structured Query Language, IAM, Continuous Deployment, Red Hat, SVN, CSS3, NumPy, Java Script, Celery, REST API, Html5
+
+STRENGTHS
+Problem-Solving, Interpersonal Skills
+
+EXPERIENCE
+Backend Developer - Techlogix (2022 - 2024)
+- Automated recurring tasks with IAM and documented the process.
+- Developed and maintained features using Structured Query Language and Containers.
+Backend Developer - Contour Software (2020 - 2022)
+- Automated recurring tasks with Python3 and documented the process.
+- Designed solutions based on Core Java; mentored two interns in Flask.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_020.txt,Python Developer,medium,"Candidate 020
+candidate020@example.com | +92 300 0000020 | Multan, Pakistan
+
+SUMMARY
+Backend Developer with 2 years of experience in Git, OOP and Linux.
+
+SKILLS
+Git, OOP, Linux, Pandas, Scipy, SQL, MySQL
+
+STRENGTHS
+Problem Solving, Communication
+
+EXPERIENCE
+Backend Developer - 10Pearls (2022 - 2024)
+- Worked closely with the product team, applying Flask to deliver releases on time.
+- Automated recurring tasks with Containerization and documented the process.
+Backend Developer - a fintech startup (2020 - 2022)
+- Automated recurring tasks with OOP and documented the process.
+- Collaborated with cross-functional teams on Angular and Scipy initiatives.
+
+EDUCATION
+BS Computer Science - UET Lahore"
+resume_021.pdf,Python Developer,medium,"Candidate 021
+candidate021@example.com | +92 300 0000021 | Multan, Pakistan
+Gender: Female
+
+SUMMARY
+Python Developer with 5 years of experience in HTML, Aws Lambda and Docker Compose.
+
+SKILLS
+HTML, Aws Lambda, Docker Compose, Nunit, JavaScript, Linux, Redis
+
+STRENGTHS
+Organizational Skills, Written Communication
+
+EXPERIENCE
+Python Developer - Arbisoft (2022 - 2024)
+- Worked closely with the product team, applying Redis to deliver releases on time.
+- Automated recurring tasks with Structured Query Language and documented the process.
+Python Developer - Arbisoft (2020 - 2022)
+- Improved system reliability by introducing Agile Development practices together with Linux.
+- Developed and maintained features using JavaScript and Scipy.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_022.docx,Python Developer,medium,"Candidate 022
+candidate022@example.com | +92 300 0000022 | Multan, Pakistan
+
+SUMMARY
+Python Developer with 9 years of experience in NumPy, REST API and Github.
+
+SKILLS
+NumPy, REST API, Github, Python 3, Mariadb, CSS, Flask, Object-Oriented Programming
+
+EXPERIENCE
+Python Developer - Arbisoft (2022 - 2024)
+- Worked closely with the product team, applying Kanban to deliver releases on time.
+- Collaborated with cross-functional teams on Ms Office and Mariadb initiatives.
+Python Developer - a fintech startup (2020 - 2022)
+- Automated recurring tasks with Cloudwatch and documented the process.
+- Developed and maintained features using Structured Query Language and REST API.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_023.txt,Python Developer,weak,"Candidate 023
+candidate023@example.com | +92 300 0000023 | Multan, Pakistan
+
+SUMMARY
+Backend Developer with 8 years of experience in Redis, Test Driven Development and Pandas.
+
+SKILLS
+Redis, Test Driven Development, Pandas, RHEL, Restful, DRF
+
+EXPERIENCE
+Backend Developer - Contour Software (2022 - 2024)
+- Built internal tools with Redis, reducing manual effort by 43%.
+- Collaborated with cross-functional teams on TCP/IP and Test Driven Development initiatives.
+Backend Developer - 10Pearls (2020 - 2022)
+- Worked closely with the product team, applying Microsoft Office to deliver releases on time.
+- Improved system reliability by introducing Restful practices together with Cyber Security.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_024.pdf,Python Developer,weak,"Candidate 024
+candidate024@example.com | +92 300 0000024 | Multan, Pakistan
+Gender: Male
+
+SUMMARY
+Software Engineer with 9 years of experience in Linux, T-Sql and Build Pipelines.
+
+SKILLS
+Linux, T-Sql, Build Pipelines, Unit Testing, Cascading Style Sheets
+
+STRENGTHS
+Deadline-Driven
+
+EXPERIENCE
+Software Engineer - Arbisoft (2022 - 2024)
+- Automated recurring tasks with Kubernetes and documented the process.
+- Worked closely with the product team, applying Build Pipelines to deliver releases on time.
+Software Engineer - Systems Ltd (2020 - 2022)
+- Worked closely with the product team, applying Unit Testing to deliver releases on time.
+- Automated recurring tasks with Docker-Compose and documented the process.
+
+EDUCATION
+BS Computer Science - UET Lahore"
+resume_025.docx,DevOps Engineer,strong,"Candidate 025
+candidate025@example.com | +92 300 0000025 | Multan, Pakistan
+
+SUMMARY
+Cloud Engineer with 2 years of experience in Terraform, Ansible and Kubernetes.
+
+SKILLS
+Terraform, Ansible, Kubernetes, Gitlab, Azure Devops, Jenkins, Sh Scripting, Linux, GitHub Actions, Datadog
+
+STRENGTHS
+Multitasking
+
+EXPERIENCE
+Cloud Engineer - a fintech startup (2022 - 2024)
+- Built internal tools with Google Cloud Platform, reducing manual effort by 37%.
+- Developed and maintained features using GitLab CI and Nginx.
+Cloud Engineer - Techlogix (2020 - 2022)
+- Built internal tools with GitHub Actions, reducing manual effort by 47%.
+- Improved system reliability by introducing Network Security practices together with Python.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_026.txt,DevOps Engineer,strong,"Candidate 026
+candidate026@example.com | +92 300 0000026 | Multan, Pakistan
+
+SUMMARY
+Cloud Engineer with 9 years of experience in Linux, GitLab CI and AWS.
+
+SKILLS
+Linux, GitLab CI, AWS, Bitbucket, CHEF, IAC, Kubernetes, Nginx, Unix Shell, Google Cloud Platform, Nagios
+
+EXPERIENCE
+Cloud Engineer - Contour Software (2022 - 2024)
+- Designed solutions based on Python; mentored two interns in Agile Development.
+- Developed and maintained features using SQL and Containerization.
+Cloud Engineer - Contour Software (2020 - 2022)
+- Automated recurring tasks with Linux and documented the process.
+- Worked closely with the product team, applying Microsoft Azure to deliver releases on time.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_027.pdf,DevOps Engineer,strong,"Candidate 027
+candidate027@example.com | +92 300 0000027 | Multan, Pakistan
+Gender: Female
+
+SUMMARY
+DevOps Engineer with 8 years of experience in Git, Datadog and Linux.
+
+SKILLS
+Git, Datadog, Linux, Gitlab-Ci, GKE, Unix Shell, Python, Ansible, Apache Tomcat
+
+STRENGTHS
+Problem-Solving, Multitasking
+
+EXPERIENCE
+DevOps Engineer - Techlogix (2022 - 2024)
+- Worked closely with the product team, applying Docker to deliver releases on time.
+- Designed solutions based on Infrastructure As Code; mentored two interns in Git.
+DevOps Engineer - Techlogix (2020 - 2022)
+- Worked closely with the product team, applying Aws Lambda to deliver releases on time.
+- Worked closely with the product team, applying Google Cloud Platform to deliver releases on time.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_028.docx,DevOps Engineer,medium,"Candidate 028
+candidate028@example.com | +92 300 0000028 | Multan, Pakistan
+
+SUMMARY
+Site Reliability Engineer with 6 years of experience in CHEF, Containers and Kubernetes.
+
+SKILLS
+CHEF, Containers, Kubernetes, Gitlab-Ci, Git, Azure Functions, Nginx
+
+STRENGTHS
+Organizational Skills
+
+EXPERIENCE
+Site Reliability Engineer - Techlogix (2022 - 2024)
+- Worked closely with the product team, applying Git to deliver releases on time.
+- Worked closely with the product team, applying Jira to deliver releases on time.
+Site Reliability Engineer - Techlogix (2020 - 2022)
+- Improved system reliability by introducing Celery practices together with Azure Functions.
+- Collaborated with cross-functional teams on Structured Query Language and Terraform initiatives.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_029.txt,DevOps Engineer,medium,"Candidate 029
+candidate029@example.com | +92 300 0000029 | Multan, Pakistan
+
+SUMMARY
+DevOps Engineer with 3 years of experience in Dockerfile, Bash and CHEF.
+
+SKILLS
+Dockerfile, Bash, CHEF, Infrastructure As Code, GitHub Actions, Linux, GitLab CI, Google Cloud, Azure Cloud
+
+STRENGTHS
+Public Speaking
+
+EXPERIENCE
+DevOps Engineer - a fintech startup (2022 - 2024)
+- Collaborated with cross-functional teams on Jenkins Pipeline and GitLab CI initiatives.
+- Collaborated with cross-functional teams on Linux and CHEF initiatives.
+DevOps Engineer - Techlogix (2020 - 2022)
+- Built internal tools with Python3, reducing manual effort by 55%.
+- Collaborated with cross-functional teams on Office 365 and Statistics initiatives.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_030.pdf,DevOps Engineer,medium,"Candidate 030
+candidate030@example.com | +92 300 0000030 | Multan, Pakistan
+Gender: Male
+
+SUMMARY
+Site Reliability Engineer with 4 years of experience in Microsoft Azure, Jenkins Pipeline and GitLab CI.
+
+SKILLS
+Microsoft Azure, Jenkins Pipeline, GitLab CI, Puppet, Linux, Aws Cloud
+
+STRENGTHS
+Teamwork
+
+EXPERIENCE
+Site Reliability Engineer - NetSol (2022 - 2024)
+- Developed and maintained features using Ms Word and GitLab CI.
+- Built internal tools with Nagios, reducing manual effort by 47%.
+Site Reliability Engineer - NetSol (2020 - 2022)
+- Worked closely with the product team, applying Jira to deliver releases on time.
+- Collaborated with cross-functional teams on GitHub Actions and Shell Script initiatives.
+
+EDUCATION
+BS Computer Science - Air University"
+resume_031.docx,DevOps Engineer,weak,"Candidate 031
+candidate031@example.com | +92 300 0000031 | Multan, Pakistan
+
+SUMMARY
+Site Reliability Engineer with 6 years of experience in Python3, Terraform and Dockerfile.
+
+SKILLS
+Python3, Terraform, Dockerfile, Cloud Functions
+
+STRENGTHS
+Time Management
+
+EXPERIENCE
+Site Reliability Engineer - Techlogix (2022 - 2024)
+- Developed and maintained features using Terraform and Oracle 19C.
+- Designed solutions based on Cloud Functions; mentored two interns in Core Java.
+Site Reliability Engineer - a fintech startup (2020 - 2022)
+- Built internal tools with REST API, reducing manual effort by 48%.
+- Worked closely with the product team, applying Dockerfile to deliver releases on time.
+
+EDUCATION
+BS Computer Science - UET Lahore"
+resume_032.txt,DevOps Engineer,weak,"Candidate 032
+candidate032@example.com | +92 300 0000032 | Multan, Pakistan
+
+SUMMARY
+Cloud Engineer with 8 years of experience in K8S, Git and GitHub Actions.
+
+SKILLS
+K8S, Git, GitHub Actions, Jenkins, Jira
+
+STRENGTHS
+Problem Solving
+
+EXPERIENCE
+Cloud Engineer - Systems Ltd (2022 - 2024)
+- Developed and maintained features using K8S and Jenkins.
+- Improved system reliability by introducing RHEL practices together with Microsoft Office.
+Cloud Engineer - Systems Ltd (2020 - 2022)
+- Built internal tools with Jmeter, reducing manual effort by 59%.
+- Built internal tools with Git, reducing manual effort by 47%.
+
+EDUCATION
+BS Computer Science - UET Lahore"
+resume_033.pdf,Web Designing,strong,"Candidate 033
+candidate033@example.com | +92 300 0000033 | Multan, Pakistan
+Gender: Female
+
+SUMMARY
+Web Designer with 6 years of experience in jQuery, User Experience and Shopify.
+
+SKILLS
+jQuery, User Experience, Shopify, Adobe Illustrator, Bootstrap, React, CSS, Invision, Mobile First Design, PHP7
+
+EXPERIENCE
+Web Designer - Systems Ltd (2022 - 2024)
+- Developed and maintained features using Red Hat and PHP7.
+- Collaborated with cross-functional teams on Invision and Jira initiatives.
+Web Designer - Contour Software (2020 - 2022)
+- Worked closely with the product team, applying Network Security to deliver releases on time.
+- Developed and maintained features using SEO and Angular.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_034.docx,Web Designing,strong,"Candidate 034
+candidate034@example.com | +92 300 0000034 | Multan, Pakistan
+
+SUMMARY
+Front-end Developer with 5 years of experience in Angular.Js, SEO and Twitter Bootstrap.
+
+SKILLS
+Angular.Js, SEO, Twitter Bootstrap, Adobe Photoshop, React Js, UI/UX Design, ES6, HTML, Css 3
+
+STRENGTHS
+Teamwork
+
+EXPERIENCE
+Front-end Developer - Techlogix (2022 - 2024)
+- Built internal tools with Scrum, reducing manual effort by 57%.
+- Developed and maintained features using Responsive Web Design and jQuery.
+Front-end Developer - Systems Ltd (2020 - 2022)
+- Built internal tools with Angular.Js, reducing manual effort by 35%.
+- Worked closely with the product team, applying UI/UX Design to deliver releases on time.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_035.txt,Web Designing,strong,"Candidate 035
+candidate035@example.com | +92 300 0000035 | Multan, Pakistan
+
+SUMMARY
+UI Designer with 8 years of experience in PHP, WordPress and Figma.
+
+SKILLS
+PHP, WordPress, Figma, Html5, User Interface Design, Adobe Creative Suite, Responsive Design, SEO, Twitter Bootstrap
+
+STRENGTHS
+Problem Solving
+
+EXPERIENCE
+UI Designer - Systems Ltd (2022 - 2024)
+- Improved system reliability by introducing React practices together with Angular.
+- Built internal tools with Twitter Bootstrap, reducing manual effort by 22%.
+UI Designer - Contour Software (2020 - 2022)
+- Worked closely with the product team, applying MySQL to deliver releases on time.
+- Collaborated with cross-functional teams on JavaScript and Adobe Creative Suite initiatives.
+
+EDUCATION
+BS Computer Science - Air University"
+resume_036.pdf,Web Designing,medium,"Candidate 036
+candidate036@example.com | +92 300 0000036 | Multan, Pakistan
+Gender: Male
+
+SUMMARY
+Front-end Developer with 7 years of experience in PHP7, WordPress and Adobe Photoshop.
+
+SKILLS
+PHP7, WordPress, Adobe Photoshop, jQuery, Twitter Bootstrap, React, JavaScript
+
+EXPERIENCE
+Front-end Developer - Contour Software (2022 - 2024)
+- Worked closely with the product team, applying Red Hat to deliver releases on time.
+- Automated recurring tasks with CSS3 and documented the process.
+Front-end Developer - Arbisoft (2020 - 2022)
+- Built internal tools with SOC, reducing manual effort by 58%.
+- Designed solutions based on Twitter Bootstrap; mentored two interns in jQuery.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_037.docx,Web Designing,medium,"Candidate 037
+candidate037@example.com | +92 300 0000037 | Multan, Pakistan
+
+SUMMARY
+UI Designer with 6 years of experience in jQuery, CSS3 and WordPress.
+
+SKILLS
+jQuery, CSS3, WordPress, PHP7, Html5, Twitter Bootstrap
+
+STRENGTHS
+Organizational Skills, Problem Solving
+
+EXPERIENCE
+UI Designer - Contour Software (2022 - 2024)
+- Designed solutions based on Bitbucket; mentored two interns in Twitter Bootstrap.
+- Collaborated with cross-functional teams on Agile and CSS3 initiatives.
+UI Designer - Techlogix (2020 - 2022)
+- Improved system reliability by introducing Figma practices together with Database Design.
+- Designed solutions based on WordPress; mentored two interns in Angular.
+
+EDUCATION
+BS Computer Science - UET Lahore"
+resume_038.txt,Web Designing,medium,"Candidate 038
+candidate038@example.com | +92 300 0000038 | Multan, Pakistan
+
+SUMMARY
+Web Designer with 9 years of experience in ES6, jQuery and Bootstrap.
+
+SKILLS
+ES6, jQuery, Bootstrap, Figma
+
+STRENGTHS
+Teamwork, Problem Solving
+
+EXPERIENCE
+Web Designer - a fintech startup (2022 - 2024)
+- Automated recurring tasks with Windows Server and documented the process.
+- Designed solutions based on jQuery; mentored two interns in WordPress.
+Web Designer - 10Pearls (2020 - 2022)
+- Worked closely with the product team, applying Figma to deliver releases on time.
+- Automated recurring tasks with User Experience and documented the process.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_039.pdf,Web Designing,weak,"Candidate 039
+candidate039@example.com | +92 300 0000039 | Multan, Pakistan
+Gender: Female
+
+SUMMARY
+Front-end Developer with 6 years of experience in Coreldraw, CSS and Shopify.
+
+SKILLS
+Coreldraw, CSS, Shopify, Angular
+
+STRENGTHS
+Teamwork
+
+EXPERIENCE
+Front-end Developer - Arbisoft (2022 - 2024)
+- Worked closely with the product team, applying Coreldraw to deliver releases on time.
+- Improved system reliability by introducing PHP7 practices together with Kubernetes.
+Front-end Developer - NetSol (2020 - 2022)
+- Collaborated with cross-functional teams on Jenkins Pipeline and Shopify initiatives.
+- Collaborated with cross-functional teams on Angular and Angular initiatives.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_040.docx,Web Designing,weak,"Candidate 040
+candidate040@example.com | +92 300 0000040 | Multan, Pakistan
+
+SUMMARY
+UI Designer with 8 years of experience in jQuery, PHP7 and UI/UX Design.
+
+SKILLS
+jQuery, PHP7, UI/UX Design, Microsoft Office, Plsql
+
+STRENGTHS
+Communication Skills
+
+EXPERIENCE
+UI Designer - 10Pearls (2022 - 2024)
+- Improved system reliability by introducing jQuery practices together with Mariadb.
+- Collaborated with cross-functional teams on Asana and UI/UX Design initiatives.
+UI Designer - Contour Software (2020 - 2022)
+- Built internal tools with Windows Administration, reducing manual effort by 26%.
+- Developed and maintained features using Plsql and jQuery.
+
+EDUCATION
+BS Computer Science - COMSATS University"
+resume_041.txt,Testing,strong,"Candidate 041
+candidate041@example.com | +92 300 0000041 | Multan, Pakistan
+
+SUMMARY
+QA Engineer with 3 years of experience in TSQL, Python and Core Java.
+
+SKILLS
+TSQL, Python, Core Java, Jenkins, Regression Testing, Jira, Agile Methodology
+
+STRENGTHS
+Teamwork, Analytical Problem Solving
+
+EXPERIENCE
+QA Engineer - 10Pearls (2022 - 2024)
+- Worked closely with the product team, applying Load Testing to deliver releases on time.
+- Automated recurring tasks with CI/CD and documented the process.
+QA Engineer - Contour Software (2020 - 2022)
+- Collaborated with cross-functional teams on Bug Tracking and Agile Methodology initiatives.
+- Built internal tools with Core Java, reducing manual effort by 23%.
+
+EDUCATION
+BS Computer Science - Air University"
+resume_042.pdf,Testing,strong,"Candidate 042
+candidate042@example.com | +92 300 0000042 | Multan, Pakistan
+Gender: Male
+
+SUMMARY
+SDET with 9 years of experience in Jenkins, Postman and Agile.
+
+SKILLS
+Jenkins, Postman, Agile, Jira, Ci-Cd, Test Cases, Unit Testing, Java Se
+
+STRENGTHS
+Troubleshooting
+
+EXPERIENCE
+SDET - Arbisoft (2022 - 2024)
+- Built internal tools with Performance Testing, reducing manual effort by 39%.
+- Automated recurring tasks with Ms Office and documented the process.
+SDET - Contour Software (2020 - 2022)
+- Collaborated with cross-functional teams on Unit Testing and Structured Query Language initiatives.
+- Collaborated with cross-functional teams on Java Se and Jenkins initiatives.
+
+EDUCATION
+BS Computer Science - COMSATS University"
+resume_043.docx,Testing,strong,"Candidate 043
+candidate043@example.com | +92 300 0000043 | Multan, Pakistan
+
+SUMMARY
+Software Tester with 5 years of experience in Defect Management, Junit and Core Java.
+
+SKILLS
+Defect Management, Junit, Core Java, Software Testing, Webdriver, Performance Testing, Automated Testing, Soapui
+
+EXPERIENCE
+Software Tester - 10Pearls (2022 - 2024)
+- Collaborated with cross-functional teams on Jira and Soapui initiatives.
+- Designed solutions based on Python; mentored two interns in Jenkins.
+Software Tester - Techlogix (2020 - 2022)
+- Designed solutions based on Webdriver; mentored two interns in Agile.
+- Designed solutions based on Microsoft Word; mentored two interns in Junit.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_044.txt,Testing,medium,"Candidate 044
+candidate044@example.com | +92 300 0000044 | Multan, Pakistan
+
+SUMMARY
+Software Tester with 4 years of experience in Unit Testing, Software Testing and Agile Development.
+
+SKILLS
+Unit Testing, Software Testing, Agile Development, Jira, Performance Testing, Defect Tracking, Java
+
+STRENGTHS
+Communication, Time Management
+
+EXPERIENCE
+Software Tester - Arbisoft (2022 - 2024)
+- Developed and maintained features using Java and Git.
+- Developed and maintained features using Defect Tracking and Linux.
+Software Tester - NetSol (2020 - 2022)
+- Developed and maintained features using Performance Testing and Azure Devops.
+- Automated recurring tasks with Apache Http Server and documented the process.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_045.pdf,Testing,medium,"Candidate 045
+candidate045@example.com | +92 300 0000045 | Multan, Pakistan
+Gender: Female
+
+SUMMARY
+QA Engineer with 7 years of experience in Load Testing, Automated Testing and CI/CD.
+
+SKILLS
+Load Testing, Automated Testing, CI/CD, Python, JEST
+
+EXPERIENCE
+QA Engineer - NetSol (2022 - 2024)
+- Collaborated with cross-functional teams on JEST and JavaScript initiatives.
+- Built internal tools with CI/CD, reducing manual effort by 15%.
+QA Engineer - Contour Software (2020 - 2022)
+- Worked closely with the product team, applying Powerpoint to deliver releases on time.
+- Automated recurring tasks with SQL and documented the process.
+
+EDUCATION
+BS Computer Science - Air University"
+resume_046.docx,Testing,medium,"Candidate 046
+candidate046@example.com | +92 300 0000046 | Multan, Pakistan
+
+SUMMARY
+SDET with 7 years of experience in Test Automation, Python 3 and Bug Tracking.
+
+SKILLS
+Test Automation, Python 3, Bug Tracking, Jenkins, Selenium, Ci-Cd, Performance Testing
+
+EXPERIENCE
+SDET - Arbisoft (2022 - 2024)
+- Automated recurring tasks with Performance Testing and documented the process.
+- Collaborated with cross-functional teams on Responsive Design and Microsoft Word initiatives.
+SDET - a fintech startup (2020 - 2022)
+- Improved system reliability by introducing Confluence practices together with Python 3.
+- Built internal tools with API Testing, reducing manual effort by 23%.
+
+EDUCATION
+BS Computer Science - COMSATS University"
+resume_047.txt,Testing,weak,"Candidate 047
+candidate047@example.com | +92 300 0000047 | Multan, Pakistan
+
+SUMMARY
+Software Tester with 9 years of experience in Python, Unit Tests and Webdriver.
+
+SKILLS
+Python, Unit Tests, Webdriver, Stress Testing
+
+STRENGTHS
+Deadline-Driven, Cross-Functional Collaboration
+
+EXPERIENCE
+Software Tester - Arbisoft (2022 - 2024)
+- Automated recurring tasks with Python and documented the process.
+- Built internal tools with Agile, reducing manual effort by 31%.
+Software Tester - Arbisoft (2020 - 2022)
+- Automated recurring tasks with Structured Query Language and documented the process.
+- Automated recurring tasks with Webdriver and documented the process.
+
+EDUCATION
+BS Computer Science - COMSATS University"
+resume_048.pdf,Testing,weak,"Candidate 048
+candidate048@example.com | +92 300 0000048 | Multan, Pakistan
+Gender: Male
+
+SUMMARY
+Software Tester with 9 years of experience in Software Testing, SQL and Unit Testing.
+
+SKILLS
+Software Testing, SQL, Unit Testing
+
+STRENGTHS
+Time Management, Communication
+
+EXPERIENCE
+Software Tester - Contour Software (2022 - 2024)
+- Automated recurring tasks with Software Testing and documented the process.
+- Worked closely with the product team, applying Cascading Style Sheets to deliver releases on time.
+Software Tester - Contour Software (2020 - 2022)
+- Automated recurring tasks with Unit Testing and documented the process.
+- Built internal tools with Unit Testing, reducing manual effort by 24%.
+
+EDUCATION
+BS Computer Science - UET Lahore"
+resume_049.docx,Network Security Engineer,strong,"Candidate 049
+candidate049@example.com | +92 300 0000049 | Multan, Pakistan
+
+SUMMARY
+Network Engineer with 7 years of experience in Python, Microsoft Azure and TCP/IP.
+
+SKILLS
+Python, Microsoft Azure, TCP/IP, IPS, Bash, Metasploit, SIEM, Information Security, Linux, CCNP
+
+EXPERIENCE
+Network Engineer - Techlogix (2022 - 2024)
+- Built internal tools with Asana, reducing manual effort by 55%.
+- Improved system reliability by introducing Networking practices together with Selenium.
+Network Engineer - a fintech startup (2020 - 2022)
+- Worked closely with the product team, applying Bash to deliver releases on time.
+- Designed solutions based on Windows Server; mentored two interns in IPS.
+
+EDUCATION
+BS Computer Science - Air University"
+resume_050.txt,Network Security Engineer,strong,"Candidate 050
+candidate050@example.com | +92 300 0000050 | Multan, Pakistan
+
+SUMMARY
+Security Analyst with 3 years of experience in IDS, Bash and CCNA.
+
+SKILLS
+IDS, Bash, CCNA, Penetration Testing, Cryptography, WAN, Active Directory, RDS, Azure Cloud
+
+STRENGTHS
+Verbal Communication
+
+EXPERIENCE
+Security Analyst - a fintech startup (2022 - 2024)
+- Automated recurring tasks with Linux and documented the process.
+- Improved system reliability by introducing Docker practices together with Penetration Testing.
+Security Analyst - 10Pearls (2020 - 2022)
+- Collaborated with cross-functional teams on Version Control and Ms Office initiatives.
+- Worked closely with the product team, applying Cryptography to deliver releases on time.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_051.pdf,Network Security Engineer,strong,"Candidate 051
+candidate051@example.com | +92 300 0000051 | Multan, Pakistan
+Gender: Female
+
+SUMMARY
+Network Engineer with 9 years of experience in TCP/IP, Windows Administration and Cryptography.
+
+SKILLS
+TCP/IP, Windows Administration, Cryptography, Network Security, Azure, Bash Scripting, Splunk, Python, Red Hat
+
+EXPERIENCE
+Network Engineer - Techlogix (2022 - 2024)
+- Built internal tools with React, reducing manual effort by 22%.
+- Built internal tools with AWS, reducing manual effort by 54%.
+Network Engineer - 10Pearls (2020 - 2022)
+- Developed and maintained features using Azure and Asana.
+- Designed solutions based on Network Security; mentored two interns in Cybersecurity.
+
+EDUCATION
+BS Computer Science - COMSATS University"
+resume_052.docx,Network Security Engineer,medium,"Candidate 052
+candidate052@example.com | +92 300 0000052 | Multan, Pakistan
+
+SUMMARY
+Network Engineer with 1 years of experience in SOC, CCNA and Active Directory.
+
+SKILLS
+SOC, CCNA, Active Directory, Cloudwatch, DHCP, Network Security
+
+STRENGTHS
+Problem-Solving, Communication
+
+EXPERIENCE
+Network Engineer - Systems Ltd (2022 - 2024)
+- Improved system reliability by introducing SVN practices together with Agile.
+- Built internal tools with Microsoft Office, reducing manual effort by 35%.
+Network Engineer - Arbisoft (2020 - 2022)
+- Automated recurring tasks with Centos and documented the process.
+- Improved system reliability by introducing Cloudwatch practices together with DHCP.
+
+EDUCATION
+BS Computer Science - UET Lahore"
+resume_053.txt,Network Security Engineer,medium,"Candidate 053
+candidate053@example.com | +92 300 0000053 | Multan, Pakistan
+
+SUMMARY
+Security Analyst with 1 years of experience in Cloudwatch, Cisco and Cryptography.
+
+SKILLS
+Cloudwatch, Cisco, Cryptography, Network Administration, Windows Server, Azure Cloud, Bash
+
+STRENGTHS
+Problem Solving
+
+EXPERIENCE
+Security Analyst - Techlogix (2022 - 2024)
+- Worked closely with the product team, applying HTML to deliver releases on time.
+- Improved system reliability by introducing Trello practices together with Network Administration.
+Security Analyst - Techlogix (2020 - 2022)
+- Worked closely with the product team, applying Bash to deliver releases on time.
+- Built internal tools with Agile Development, reducing manual effort by 59%.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_054.pdf,Network Security Engineer,medium,"Candidate 054
+candidate054@example.com | +92 300 0000054 | Multan, Pakistan
+Gender: Male
+
+SUMMARY
+Network Engineer with 3 years of experience in Security Monitoring, Bash and Metasploit.
+
+SKILLS
+Security Monitoring, Bash, Metasploit, DNS, Computer Networking, Routing And Switching, Azure
+
+STRENGTHS
+Time Management
+
+EXPERIENCE
+Network Engineer - Arbisoft (2022 - 2024)
+- Built internal tools with Aws Lambda, reducing manual effort by 47%.
+- Developed and maintained features using Git and Routing And Switching.
+Network Engineer - Arbisoft (2020 - 2022)
+- Improved system reliability by introducing Metasploit practices together with Azure.
+- Developed and maintained features using Trello and My Sql.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_055.docx,Network Security Engineer,weak,"Candidate 055
+candidate055@example.com | +92 300 0000055 | Multan, Pakistan
+
+SUMMARY
+Network Engineer with 6 years of experience in LAN, Encryption and Bash.
+
+SKILLS
+LAN, Encryption, Bash
+
+STRENGTHS
+Communication Skills
+
+EXPERIENCE
+Network Engineer - NetSol (2022 - 2024)
+- Developed and maintained features using Firewalls and Sprint Planning.
+- Designed solutions based on LAN; mentored two interns in Machine Learning.
+Network Engineer - Systems Ltd (2020 - 2022)
+- Improved system reliability by introducing Bash practices together with Encryption.
+- Improved system reliability by introducing LAN practices together with Encryption.
+
+EDUCATION
+BS Computer Science - COMSATS University"
+resume_056.txt,Network Security Engineer,weak,"Candidate 056
+candidate056@example.com | +92 300 0000056 | Multan, Pakistan
+
+SUMMARY
+Security Analyst with 6 years of experience in Ethical Hacking, Active Directory and Cryptography.
+
+SKILLS
+Ethical Hacking, Active Directory, Cryptography
+
+STRENGTHS
+Problem Solving, Time Management
+
+EXPERIENCE
+Security Analyst - Techlogix (2022 - 2024)
+- Automated recurring tasks with Sh Scripting and documented the process.
+- Developed and maintained features using Microsoft Office and Active Directory.
+Security Analyst - 10Pearls (2020 - 2022)
+- Improved system reliability by introducing Cryptography practices together with Ethical Hacking.
+- Developed and maintained features using Ethical Hacking and Ethical Hacking.
+
+EDUCATION
+BS Computer Science - COMSATS University"
+resume_057.pdf,Database,strong,"Candidate 057
+candidate057@example.com | +92 300 0000057 | Multan, Pakistan
+Gender: Female
+
+SUMMARY
+Database Developer with 1 years of experience in Active Directory, SQL and Bash.
+
+SKILLS
+Active Directory, SQL, Bash, Database Design, Microsoft SQL Server, Ubuntu, My Sql
+
+EXPERIENCE
+Database Developer - 10Pearls (2022 - 2024)
+- Developed and maintained features using Data Pipelines and Mongo Db.
+- Improved system reliability by introducing Active Directory practices together with Gitlab.
+Database Developer - Systems Ltd (2020 - 2022)
+- Worked closely with the product team, applying Microsoft SQL Server to deliver releases on time.
+- Automated recurring tasks with SQL and documented the process.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_058.docx,Database,strong,"Candidate 058
+candidate058@example.com | +92 300 0000058 | Multan, Pakistan
+
+SUMMARY
+SQL Developer with 1 years of experience in Database Tuning, SQL and MySQL.
+
+SKILLS
+Database Tuning, SQL, MySQL, Oracle 19C, RHEL, Normalization, Postgre Sql, ETL
+
+STRENGTHS
+Problem Solving, Communication Skills
+
+EXPERIENCE
+SQL Developer - Techlogix (2022 - 2024)
+- Automated recurring tasks with Database Tuning and documented the process.
+- Automated recurring tasks with Confluence and documented the process.
+SQL Developer - Contour Software (2020 - 2022)
+- Automated recurring tasks with Spark and documented the process.
+- Worked closely with the product team, applying TensorFlow to deliver releases on time.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_059.txt,Database,strong,"Candidate 059
+candidate059@example.com | +92 300 0000059 | Multan, Pakistan
+
+SUMMARY
+SQL Developer with 8 years of experience in Bash, ELT and Windows Server.
+
+SKILLS
+Bash, ELT, Windows Server, Ubuntu, Sql Queries, Data Warehousing, PSQL
+
+EXPERIENCE
+SQL Developer - Techlogix (2022 - 2024)
+- Worked closely with the product team, applying Database Administration to deliver releases on time.
+- Designed solutions based on Windows Server; mentored two interns in Data Modelling.
+SQL Developer - Techlogix (2020 - 2022)
+- Built internal tools with Bash, reducing manual effort by 22%.
+- Improved system reliability by introducing Scikit practices together with MongoDB.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_060.pdf,Database,medium,"Candidate 060
+candidate060@example.com | +92 300 0000060 | Multan, Pakistan
+Gender: Male
+
+SUMMARY
+Database Administrator with 8 years of experience in Postgre Sql, ETL and Star Schema.
+
+SKILLS
+Postgre Sql, ETL, Star Schema, MySQL, Ms Sql, Database Administration
+
+STRENGTHS
+Communication
+
+EXPERIENCE
+Database Administrator - Systems Ltd (2022 - 2024)
+- Worked closely with the product team, applying Mongoose to deliver releases on time.
+- Automated recurring tasks with Postgre Sql and documented the process.
+Database Administrator - Systems Ltd (2020 - 2022)
+- Developed and maintained features using Confluence and MySQL.
+- Developed and maintained features using Python 3 and Microsoft Office.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_061.docx,Database,medium,"Candidate 061
+candidate061@example.com | +92 300 0000061 | Multan, Pakistan
+
+SUMMARY
+SQL Developer with 2 years of experience in PostgreSQL, Performance Tuning and Oracle Database.
+
+SKILLS
+PostgreSQL, Performance Tuning, Oracle Database, ETL
+
+STRENGTHS
+Time Management
+
+EXPERIENCE
+SQL Developer - Techlogix (2022 - 2024)
+- Worked closely with the product team, applying Grafana to deliver releases on time.
+- Built internal tools with Performance Tuning, reducing manual effort by 24%.
+SQL Developer - 10Pearls (2020 - 2022)
+- Collaborated with cross-functional teams on ETL and Dimensional Modeling initiatives.
+- Developed and maintained features using Centos and ETL.
+
+EDUCATION
+BS Computer Science - FAST NUCES"
+resume_062.txt,Database,medium,"Candidate 062
+candidate062@example.com | +92 300 0000062 | Multan, Pakistan
+
+SUMMARY
+SQL Developer with 9 years of experience in Unix Shell, SQL and Mongoose.
+
+SKILLS
+Unix Shell, SQL, Mongoose, Extract Transform Load, Centos, Windows Server
+
+STRENGTHS
+Problem Solving
+
+EXPERIENCE
+SQL Developer - Techlogix (2022 - 2024)
+- Improved system reliability by introducing Microsoft Office practices together with Microsoft SQL Server.
+- Worked closely with the product team, applying SQL to deliver releases on time.
+SQL Developer - Arbisoft (2020 - 2022)
+- Automated recurring tasks with Extract Transform Load and documented the process.
+- Collaborated with cross-functional teams on Agile and Unix Shell initiatives.
+
+EDUCATION
+BS Computer Science - Air University"
+resume_063.pdf,Database,weak,"Candidate 063
+candidate063@example.com | +92 300 0000063 | Multan, Pakistan
+Gender: Female
+
+SUMMARY
+SQL Developer with 1 years of experience in Er Diagrams, Linux Administration and MongoDB.
+
+SKILLS
+Er Diagrams, Linux Administration, MongoDB, Oracle Database
+
+STRENGTHS
+Communication
+
+EXPERIENCE
+SQL Developer - Contour Software (2022 - 2024)
+- Designed solutions based on Oracle Database; mentored two interns in Microsoft Office.
+- Improved system reliability by introducing Jira practices together with Html 5.
+SQL Developer - NetSol (2020 - 2022)
+- Automated recurring tasks with CSS and documented the process.
+- Improved system reliability by introducing Er Diagrams practices together with Oracle Database.
+
+EDUCATION
+BS Computer Science - Bahauddin Zakariya University"
+resume_064.docx,Database,weak,"Candidate 064
+candidate064@example.com | +92 300 0000064 | Multan, Pakistan
+
+SUMMARY
+Database Administrator with 7 years of experience in Mariadb, Oracle Database and Microsoft SQL Server.
+
+SKILLS
+Mariadb, Oracle Database, Microsoft SQL Server, Agile
+
+STRENGTHS
+Problem Solving
+
+EXPERIENCE
+Database Administrator - NetSol (2022 - 2024)
+- Built internal tools with Agile, reducing manual effort by 17%.
+- Collaborated with cross-functional teams on Selenium and JEE initiatives.
+Database Administrator - 10Pearls (2020 - 2022)
+- Automated recurring tasks with Jira and documented the process.
+- Designed solutions based on Mariadb; mentored two interns in Microsoft SQL Server.
+
+EDUCATION
+BS Computer Science - COMSATS University"

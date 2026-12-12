@@ -1,0 +1,22 @@
+Candidate 053
+candidate053@example.com | +92 300 0000053 | Multan, Pakistan
+
+SUMMARY
+Security Analyst with 1 years of experience in Cloudwatch, Cisco and Cryptography.
+
+SKILLS
+Cloudwatch, Cisco, Cryptography, Network Administration, Windows Server, Azure Cloud, Bash
+
+STRENGTHS
+Problem Solving
+
+EXPERIENCE
+Security Analyst - Techlogix (2022 - 2024)
+- Worked closely with the product team, applying HTML to deliver releases on time.
+- Improved system reliability by introducing Trello practices together with Network Administration.
+Security Analyst - Techlogix (2020 - 2022)
+- Worked closely with the product team, applying Bash to deliver releases on time.
+- Built internal tools with Agile Development, reducing manual effort by 59%.
+
+EDUCATION
+BS Computer Science - FAST NUCES

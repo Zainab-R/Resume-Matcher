@@ -1,0 +1,22 @@
+Candidate 011
+candidate011@example.com | +92 300 0000011 | Multan, Pakistan
+
+SUMMARY
+Java Developer with 4 years of experience in Restful Api, Object-Oriented Programming and Agile.
+
+SKILLS
+Restful Api, Object-Oriented Programming, Agile, Apache Maven, Java Se, Docker Compose, React Js, Source Control, Test Driven Development, JPA
+
+STRENGTHS
+Working In Teams
+
+EXPERIENCE
+Java Developer - 10Pearls (2022 - 2024)
+- Improved system reliability by introducing Spring practices together with MySQL.
+- Worked closely with the product team, applying Oracle 11G to deliver releases on time.
+Java Developer - a fintech startup (2020 - 2022)
+- Automated recurring tasks with Apache Maven and documented the process.
+- Developed and maintained features using Docker Compose and Java Se.
+
+EDUCATION
+BS Computer Science - UET Lahore
